@@ -1,0 +1,46 @@
+{'Title': 'Sherlock Holmes', 'Author': 'Sir Arthur Conan Doyle', 'ISBN': 9780143469698, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Unique Dictionary', 'Author': 'M Sen', 'ISBN': 0, 'Status': 'Not Available', 'Borrower': 'P Banik'}
+{'Title': 'Feluda Samagra', 'Author': 'Satyajit Ray', 'ISBN': 9788177564556, 'Status': 'Not Available', 'Borrower': 'R Chatterjee'}
+{'Title': 'Abol Tabol', 'Author': 'Sukumar Ray', 'ISBN': 9788170662358, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Byomkesh Bakshi Omnibus', 'Author': 'Sharadindu Bandyopadhyay', 'ISBN': 9788129135841, 'Status': 'Not Available', 'Borrower': 'S Dasgupta'}
+{'Title': 'Physics Fundamentals Class 11', 'Author': 'S K Bhattacharya', 'ISBN': 0, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Malgudi Days', 'Author': 'R K Narayan', 'ISBN': 9788185986173, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Chander Pahar', 'Author': 'Bibhutibhushan Bandyopadhyay', 'ISBN': 9788179552216, 'Status': 'Not Available', 'Borrower': 'A Mukherjee'}
+{'Title': 'Let Us C', 'Author': 'Yashavant Kanetkar', 'ISBN': 9789389845686, 'Status': 'Not Available', 'Borrower': 'T Roy'}
+{'Title': 'Gitanjali', 'Author': 'Rabindranath Tagore', 'ISBN': 9788129115836, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Higher Algebra', 'Author': 'H S Hall and S R Knight', 'ISBN': 9789351411451, 'Status': 'Not Available', 'Borrower': 'D Ghosh'}
+{'Title': 'Local Railway Timetable 2026', 'Author': 'Eastern Railway Press', 'ISBN': 0, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'The White Tiger', 'Author': 'Aravind Adiga', 'ISBN': 9788172238476, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Pather Panchali', 'Author': 'Bibhutibhushan Bandyopadhyay', 'ISBN': 9788170661238, 'Status': 'Not Available', 'Borrower': 'K Mondal'}
+{'Title': 'Concepts of Physics Vol 1', 'Author': 'H C Verma', 'ISBN': 9788177091878, 'Status': 'Not Available', 'Borrower': 'N Saha'}
+{'Title': 'Bengali Grammar Handbook', 'Author': 'B Chakraborty', 'ISBN': 0, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Train to Pakistan', 'Author': 'Khushwant Singh', 'ISBN': 9780143065883, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Wings of Fire', 'Author': 'A P J Abdul Kalam', 'ISBN': 9788173711466, 'Status': 'Not Available', 'Borrower': 'S Bose'}
+{'Title': 'Dune', 'Author': 'Frank Herbert', 'ISBN': 9780441172719, 'Status': 'Not Available', 'Borrower': 'A Sharma'}
+{'Title': 'Death Note Vol 1', 'Author': 'Tsugumi Ohba', 'ISBN': 9781421501680, 'Status': 'Not Available', 'Borrower': 'R Verma'}
+{'Title': 'The Hobbit', 'Author': 'J R R Tolkien', 'ISBN': 9780547928227, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': '1984', 'Author': 'George Orwell', 'ISBN': 9780451524935, 'Status': 'Not Available', 'Borrower': 'K Nair'}
+{'Title': 'One Piece Vol 1', 'Author': 'Eiichiro Oda', 'ISBN': 9781569319017, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'And Then There Were None', 'Author': 'Agatha Christie', 'ISBN': 9780062073488, 'Status': 'Not Available', 'Borrower': 'S Menon'}
+{'Title': 'Atomic Habits', 'Author': 'James Clear', 'ISBN': 9780735211292, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Naruto Vol 1', 'Author': 'Masashi Kishimoto', 'ISBN': 9781569319000, 'Status': 'Not Available', 'Borrower': 'D Biswas'}
+{'Title': 'Pride and Prejudice', 'Author': 'Jane Austen', 'ISBN': 9780141439518, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'The Silent Patient', 'Author': 'Alex Michaelides', 'ISBN': 9781250301697, 'Status': 'Not Available', 'Borrower': 'M Joshi'}
+{'Title': 'Attack on Titan Vol 1', 'Author': 'Hajime Isayama', 'ISBN': 9781612620244, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'A Brief History of Time', 'Author': 'Stephen Hawking', 'ISBN': 9780553380163, 'Status': 'Not Available', 'Borrower': 'V Patel'}
+{'Title': 'The Shining', 'Author': 'Stephen King', 'ISBN': 9780307743657, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Watchmen', 'Author': 'Alan Moore', 'ISBN': 9781779501127, 'Status': 'Not Available', 'Borrower': 'T Malhotra'}
+{'Title': 'Sapiens', 'Author': 'Yuval Noah Harari', 'ISBN': 9780062316097, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Berserk Vol 1', 'Author': 'Kentaro Miura', 'ISBN': 9781593070205, 'Status': 'Not Available', 'Borrower': 'J Fernandez'}
+{'Title': 'To Kill a Mockingbird', 'Author': 'Harper Lee', 'ISBN': 9780060935467, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Project Hail Mary', 'Author': 'Andy Weir', 'ISBN': 9780593135204, 'Status': 'Not Available', 'Borrower': 'N Kapoor'}
+{'Title': 'Jujutsu Kaisen Vol 1', 'Author': 'Gege Akutami', 'ISBN': 9781974710027, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'The Alchemist', 'Author': 'Paulo Coelho', 'ISBN': 9780062315007, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Chainsaw Man Vol 1', 'Author': 'Tatsuki Fujimoto', 'ISBN': 9781974709939, 'Status': 'Not Available', 'Borrower': 'P Reddy'}
+{'Title': 'Harry Potter and the Philosophers Stone', 'Author': 'J K Rowling', 'ISBN': 9781408855652, 'Status': 'Not Available', 'Borrower': 'G Kulkarni'}
+{'Title': 'Clean Code', 'Author': 'Robert C Martin', 'ISBN': 9780132350884, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Fullmetal Alchemist Vol 1', 'Author': 'Hiromu Arakawa', 'ISBN': 9781591169208, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'The Da Vinci Code', 'Author': 'Dan Brown', 'ISBN': 9780307474278, 'Status': 'Not Available', 'Borrower': 'R Iyer'}
+{'Title': 'Maus', 'Author': 'Art Spiegelman', 'ISBN': 9780679748403, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'Archive Magazine Issue 42', 'Author': 'Editorial Board', 'ISBN': 0, 'Status': 'Available', 'Borrower': 'N/A'}
+{'Title': 'The Great Gatsby', 'Author': 'F Scott Fitzgerald', 'ISBN': 9780743273565, 'Status': 'Not Available', 'Borrower': 'B Chatterjee'}
